@@ -1,0 +1,4 @@
+- [ ] Fix routing in backend/main.go to properly serve static files without blocking API routes
+- [ ] Add error checking for rows.Err() in GetStudents and SearchStudents in backend/handlers/student_handler.go
+- [ ] Test the server by running it and verifying API endpoints work
+- [ ] Verify frontend loads correctly
